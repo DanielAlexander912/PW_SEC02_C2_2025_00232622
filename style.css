@@ -1,0 +1,57 @@
+html {
+    height: 100%;
+}
+body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+}
+
+div {
+    font-family: "Arial", sans-serif;
+}
+
+.upperSection {
+    width: 98%;
+    padding: 1%;
+    background-color: #29aa50;
+    color: #ffffff;
+}
+
+.mainSection {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.mainSection div {
+    width: 30%;
+    padding: 1%;
+}
+
+.lowerSection {
+    width: 98%;
+    padding: 1%;
+    background-color: #3894c9;
+    color: #ffffff;
+}
+
+.buttonsSection {
+    width: 98%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 1%;
+}
+
+button {
+    margin: 1%;
+    width: 20%;
+    border-radius: 0.5em;
+    border-color: transparent;
+    background-color: #6db0d6;
+    color: #ffffff;
+    padding: 1%;
+    cursor: grab;
+}
