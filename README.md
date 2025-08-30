@@ -1,1 +1,2 @@
-# PW_SEC02_C2_2025_00232622
+# Programación Web - Examen 1
+Daniel Alexander Armas Domínguez 00232622 - Sección 02
